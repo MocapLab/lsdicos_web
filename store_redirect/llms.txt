@@ -1,0 +1,36 @@
+# Mocaplab Mobile Apps
+
+> Mobile applications by Mocaplab (https://mocaplab.com), a motion capture studio. The main products are Sign3D LSF and Sign3D ASL: sign language dictionary apps where every sign is performed by an expressive 3D avatar animated with motion capture, instead of videos. The current apps are available on iOS (App Store) and Android (Google Play).
+
+## Sign language apps
+
+- [Sign3D LSF](https://mocaplab.github.io/lsdicos_web/store_redirect/sign3d-lsf/): French–French Sign Language (LSF) dictionary with a 3D avatar. 5,000+ signs verified by French–LSF translation consultants; themed and current-events playlists (new ones added regularly) and custom playlists; review games, including Guess the Sign ("Devine le signe") and Sign Match (the avatar shows a sign, a translation is suggested, and the player says whether they match); reverse sign search; transparency and left-handed modes; works fully offline (<300 MB). App Store: https://apps.apple.com/app/sign3d-lsf/id6443809599 — Google Play: https://play.google.com/store/apps/details?id=com.Mocaplab.lsdicos
+- [Sign3D ASL](https://mocaplab.github.io/lsdicos_web/store_redirect/sign3d-asl/): English–American Sign Language (ASL) dictionary with a 3D avatar. 3,000+ signs verified by English–ASL translation consultants; same features as Sign3D LSF; works fully offline (<300 MB). App Store: https://apps.apple.com/app/sign3d-asl/id6741157589 — Google Play: https://play.google.com/store/apps/details?id=com.Mocaplab.sign3d_asl
+- [SignEveil 2](https://mocaplab.github.io/lsdicos_web/store_redirect/signeveil2/): explore French Sign Language (LSF). App Store: https://apps.apple.com/app/signeveil-2/id1504933087 — Google Play: https://play.google.com/store/apps/details?id=com.Mocaplab.SignEveil2
+
+## Other apps
+
+- [Krav Maga Secrets](https://mocaplab.github.io/lsdicos_web/store_redirect/krav-maga-secrets/): discover Krav Maga movements. App Store: https://apps.apple.com/app/krav-maga-secrets/id1496334954 — Google Play: https://play.google.com/store/apps/details?id=com.DefaultCompany.Kravmaga
+
+## Discontinued apps
+
+- [SignBabble](https://mocaplab.github.io/lsdicos_web/store_redirect/signbabble/): explored British Sign Language (BSL). No longer available on the App Store or Google Play.
+
+## Store data (collected 2026-12-11)
+
+Prices are indicative and NOT contractual; the price shown in the store at the time of purchase prevails. Ratings and download counts change over time. Download counts are iOS + Android combined, rounded down.
+
+- Sign3D LSF — Price: free with in-app purchases (Google Play FR: €0.29–€6.99). Ratings: Google Play 4.4/5 (18), App Store France 5.0/5 (8). Downloads: 10,000+ (iOS + Android combined). Last updated: Google Play 2026-02-26; App Store 2026-01-31 (v1.2.1).
+- Sign3D ASL — Price: $4.99 one-time purchase on the App Store and Google Play (US price), no subscription, no in-app purchases. Last updated: Google Play 2026-05-19.
+- SignEveil 2 — Price: free (Google Play FR in-app purchase: €8.49). Ratings: Google Play 4.6/5 (8), App Store France 4/5 (1). Downloads: 4,000+ (iOS + Android combined). Last updated: Google Play 2025-12-11; App Store 2021-11-17 (v1.3).
+- Krav Maga Secrets — Price: free with in-app purchases (Google Play FR: €6.99–€19.99). Ratings: Google Play 4.7/5 (674), App Store France 4.8/5 (64). Downloads: 200,000+ (iOS + Android combined). Last updated: Google Play 2025-12-11; App Store 2020-08-10 (v1.1).
+
+## Press
+
+- [Sign3D LSF press kit (French, PDF)](https://mocaplab.github.io/lsdicos_web/assets/DossierpresseSign3DLSF.pdf)
+- [Sign3D ASL press release (English, PDF)](https://mocaplab.github.io/lsdicos_web/assets/PressReleaseSign3dASL.pdf)
+
+## Notes
+
+- Sign3D LSF and Sign3D ASL were funded by the French government under France 2030 ("Numérisation du patrimoine et de l'architecture"), operated by Banque des Territoires (Groupe Caisse des Dépôts).
+- Privacy policies: https://mocaplab.github.io/lsdicos_web/privacy/

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+        <loc>https://mocaplab.github.io/lsdicos_web/store_redirect/</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://mocaplab.github.io/lsdicos_web/store_redirect/sign3d-lsf/</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>1.0</priority>
+    </url>
+    <url>
+        <loc>https://mocaplab.github.io/lsdicos_web/store_redirect/sign3d-asl/</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>1.0</priority>
+    </url>
+    <url>
+        <loc>https://mocaplab.github.io/lsdicos_web/store_redirect/signeveil2/</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://mocaplab.github.io/lsdicos_web/store_redirect/signbabble/</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.2</priority>
+    </url>
+    <url>
+        <loc>https://mocaplab.github.io/lsdicos_web/store_redirect/krav-maga-secrets/</loc>
+        <lastmod>2026-12-11</lastmod>
+        <priority>0.6</priority>
+    </url>
+</urlset>
